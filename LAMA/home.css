@@ -1,0 +1,268 @@
+/*********************************************************TAG SECTION*****************************************************************/
+
+/*********************************************************CLASS SECTION***************************************************************/
+.company-logo
+{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.nav-color
+{
+    color: black;
+}
+.nav-color:hover
+{
+    color: grey;
+}
+.feature-box
+{
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.feature-icon
+{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: white; 
+}
+.feature-icon:hover
+{
+    color: #9BA4B5;
+}
+.intent-of-action-head
+{
+    color: white;
+    padding-bottom: 10px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Noto Serif', serif;
+}
+.intent-of-action-par
+{
+    line-height: 2;
+    color: #F1F6F9;
+    text-align: center;
+}
+.details-hr
+{
+    border-style: dotted;
+    border-width: 15px;
+    border-color: black;
+    border-top: none;
+    margin-left: 45.60%;
+    margin-top: 0;
+    max-width: 9%;
+    min-width: 9%;
+    margin-bottom: 50px;
+}
+.details-header
+{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Noto Serif', serif;
+    padding-bottom: 50px;
+}
+.detail-row-img
+{
+    width: 150px;
+    height: 150px;
+    margin: 0;
+    padding-left: 0;
+    margin-left: 0;
+}
+.section-one-col-one-par
+{
+    padding-top: 55px;
+    padding-bottom: 150px;
+    padding-left: 0px;
+}
+.section-two-col-one-par
+{
+    padding-top: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Noto Serif', serif;
+    font-size: 25px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.section-two-client-model-icon
+{
+    padding-top: 50px;
+}
+.detail-row-img-section-three
+{
+    width: 225px;
+    height: 225px;
+    margin: 0;
+    padding-left: 0;
+    margin-left: 0;
+}
+.section-three-col-one-par
+{
+    padding-top: 115px;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Noto Serif', serif;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.detail-row-img-section-four
+{
+    width: 225px;
+    height: 225px;
+    margin: 0;
+    padding-left: 15px;
+    margin-left: 0;
+    padding-bottom: 15px;
+}
+.details-header-partner
+{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Noto Serif', serif;
+    padding-left: 15px;
+    padding-bottom: 75px;
+    color: white;
+    font-size: 30px;
+}
+.footer-icon
+{
+    color: white;
+    margin: 8px;
+}
+.footer-div
+{
+    margin-top: 30px;
+    text-align: center;
+}
+.foot-statement-header-start
+{
+    color: white;
+    padding-top: 10px;
+}
+.foot-statement-header-end
+{
+    color: white;
+    padding-bottom: 10px;
+}
+.foot-statement-start
+{
+    color: white;
+    line-height: 1;
+}
+.foot-statement-start-end
+{
+    color: white;
+    line-height: 1;
+    padding-bottom: 15px;
+}
+.foot-statement-end
+{
+    color: white;
+    line-height: 1;
+}
+.Copyright-statement-start
+{
+    padding-top: 15px;
+    color: grey;
+}
+.Copyright-statement
+{
+    color: grey;
+}
+/*********************************************************ID SECTION******************************************************************/
+#title
+{
+    background-color: white;
+    padding-bottom: 50px;
+}
+#imageSlideShow
+{
+    height: 500px;
+    background-color: #F0F0F0;
+    width: 100%;
+}
+#intent-of-action
+{
+    text-align: center;
+    padding-top: 10%;
+    padding-bottom: 10%;
+    padding-left: 3%;
+    padding-right: 3%;
+    background-color: #080808;
+}
+#detail-one
+{
+    padding-top: 50px;
+    background-color: white;
+}
+#first
+{
+    margin-top: 100px;
+    margin-bottom: 200px;
+    margin-left: 25px;
+    margin-right: 50px;
+}
+#second
+{
+    margin-top: 100px;
+    margin-bottom: 200px;
+    margin-left: 25px;
+    margin-right: 50px;
+}
+#third
+{
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+#detail-two
+{
+    padding-top: 50px;
+    background-color: #F0F0F0;
+    padding-bottom: 50px;
+}
+#detail-three
+{
+    padding-top: 50px;
+    background-color: white;
+    padding-bottom: 50px;
+}
+#three-first
+{
+    margin-top: 100px;
+    margin-bottom: 200px;
+    margin-left: 25px;
+    margin-right: 50px;
+}
+#three-second
+{
+    margin-top: 100px;
+    margin-bottom: 200px;
+    margin-left: 25px;
+    margin-right: 50px;
+}
+#three-third
+{
+    margin-top: 100px;
+    margin-bottom: 200px;
+    margin-left: 25px;
+    margin-right: 50px;
+}
+#partnerships
+{
+    padding-top: 115px;
+    padding-bottom: 100px;
+    background-color: #3C4048;
+}
+#footer
+{
+    padding-top: 200px;
+    padding-bottom: 25px;
+    padding-left: 100px;
+    padding-right: 100px;
+    background-color: #000000;
+    text-align: center;
+}
+/*********************************************************MEDIA QUERIES***************************************************************/
