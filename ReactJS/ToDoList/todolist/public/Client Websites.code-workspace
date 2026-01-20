@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "Client Websites",
+			"path": "../../../../../Client Websites"
+		},
+		{
+			"name": "Web Dev Sites Training",
+			"path": "../../../.."
+		},
+		{
+			"path": "../../../../../100 DAYS OF PYTHON"
+		},
+		{
+			"path": "../../../../../MODERN PYTHON"
+		}
+	],
+	"settings": {}
+}

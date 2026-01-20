@@ -1,0 +1,12 @@
+<%- include("partials/header"); -%>
+    <h1>COMPOSE</h1>
+    <form action="/compose" method="post">
+        <div class = form-group>
+            <label>Title</label>
+            <input class = "form-control" type="text" name="compIn">
+            <label>POST</label>
+            <textarea class = "form-control" name="postBody" cols="30" rows="5"></textarea>
+        </div>
+        <button class = "btn btn-primary" type="submit">PUBLISH</button>
+    </form>
+<%- include("partials/footer"); -%>
