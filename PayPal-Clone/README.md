@@ -4,7 +4,7 @@ A pixel-perfect recreation of PayPal's homepage featuring responsive navigation,
 
 ## Live Demo
 
-[View Live Project](#) - Add your deployed URL here
+[View Live Project](https://paypal-clone-vilatech.vercel.app) | [GitHub](https://github.com/ayandaxjr/Web-Development-Training/tree/master/PayPal-Clone)
 
 ---
 

@@ -4,7 +4,7 @@ A sleek image gallery application powered by the Pexels API. Browse curated high
 
 ## Preview
 
-[Live Demo](#) | [Video Demo](#)
+[Live Demo](https://photon-gallery-vilatech.vercel.app) | [GitHub](https://github.com/ayandaxjr/Web-Development-Training/tree/master/Photon)
 
 ## Features
 

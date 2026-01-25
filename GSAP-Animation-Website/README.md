@@ -4,7 +4,7 @@ A visually stunning, scroll-animated portfolio website built with GSAP (GreenSoc
 
 ## Live Demo
 
-[View Live Project](#) - Add your deployed URL here
+[View Live Project](https://gsap-animation-vilatech.vercel.app) | [GitHub](https://github.com/ayandaxjr/Web-Development-Training/tree/master/GSAP-Animation-Website)
 
 ---
 

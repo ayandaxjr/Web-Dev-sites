@@ -4,7 +4,7 @@ A free, professional QR code generator web application built with vanilla JavaSc
 
 ## Live Demo
 
-[View Live Project](#) - Add your deployed URL here
+[View Live Project](https://qr-code-generator-vilatech.vercel.app) | [GitHub](https://github.com/ayandaxjr/Web-Development-Training/tree/master/QR-Code-Generator)
 
 ---
 

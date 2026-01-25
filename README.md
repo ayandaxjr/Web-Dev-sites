@@ -24,7 +24,7 @@ A modern QR code generator with a polished UI. Users can input any text or URL a
 - Copy to clipboard functionality
 - Responsive design with smooth animations
 
-[View Project](./QR-Code-Generator/)
+[Live Demo](https://qr-code-generator-vilatech.vercel.app) | [View Code](./QR-Code-Generator/)
 
 ---
 
@@ -41,7 +41,7 @@ An interactive 8-step drum machine with multiple instrument tracks. Create custo
 - Track muting and sound selection
 - Built-in instructions modal
 
-[View Project](./Beatmaker/)
+[Live Demo](https://beatmaker-vilatech.vercel.app) | [View Code](./Beatmaker/)
 
 ---
 
@@ -57,7 +57,7 @@ A sleek image gallery powered by the Pexels API. Browse curated photos, search b
 - Responsive CSS Grid layout
 - Lazy loading for performance
 
-[View Project](./Photon/)
+[Live Demo](https://photon-gallery-vilatech.vercel.app) | [View Code](./Photon/)
 
 ---
 
@@ -73,7 +73,7 @@ The classic memory game with a retro arcade aesthetic. Test your memory by repea
 - Game state management
 - Built-in instructions modal
 
-[View Project](./Simon-Game/)
+[Live Demo](https://simon-game-vilatech.vercel.app) | [View Code](./Simon-Game/)
 
 ---
 
@@ -89,7 +89,7 @@ A visually stunning multi-page website showcasing advanced CSS and JavaScript an
 - Custom cursor interactions
 - Barba.js page transitions
 
-[View Project](./GSAP-Animation-Website/)
+[Live Demo](https://gsap-animation-vilatech.vercel.app) | [View Code](./GSAP-Animation-Website/)
 
 ---
 
@@ -105,7 +105,7 @@ A pixel-perfect recreation of PayPal's landing page UI, demonstrating attention 
 - Professional UI/UX design
 - Clean, semantic HTML
 
-[View Project](./PayPal-Clone/)
+[Live Demo](https://paypal-clone-vilatech.vercel.app) | [View Code](./PayPal-Clone/)
 
 ---
 

@@ -4,7 +4,7 @@ A fully functional drum machine/step sequencer built with vanilla JavaScript. Cr
 
 ## Preview
 
-[Live Demo](#) | [Video Demo](#)
+[Live Demo](https://beatmaker-vilatech.vercel.app) | [GitHub](https://github.com/ayandaxjr/Web-Development-Training/tree/master/Beatmaker)
 
 ## Features
 
