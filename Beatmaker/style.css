@@ -1,0 +1,451 @@
+/* ===== CSS VARIABLES ===== */
+:root {
+  --kick-light: rgb(160, 211, 224);
+  --kick-active: rgb(59, 197, 231);
+  --snare-light: rgb(224, 160, 208);
+  --snare-active: rgb(218, 58, 178);
+  --hihat-light: rgb(224, 194, 160);
+  --hihat-active: rgb(241, 158, 64);
+  --button-bg: rgb(88, 88, 88);
+  --button-muted: rgb(182, 182, 182);
+  --text-dark: #333;
+  --white: #fff;
+}
+
+/* ===== MODAL ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 1rem;
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transform: scale(0.9);
+  transition: transform 0.3s ease;
+}
+
+.modal-overlay.active .modal {
+  transform: scale(1);
+}
+
+.modal h2 {
+  color: var(--white);
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.instructions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.instruction-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.step-number {
+  background: var(--kick-active);
+  color: var(--white);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.step-content h3 {
+  color: var(--white);
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.step-content p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.close-modal {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  margin-top: 1.5rem;
+  background: var(--kick-active);
+  color: var(--white);
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.close-modal:hover {
+  background: var(--snare-active);
+  transform: scale(1.02);
+}
+
+/* ===== HEADER ROW ===== */
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.instructions-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.instructions-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.instructions-btn svg {
+  flex-shrink: 0;
+}
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  min-height: 100vh;
+}
+
+i,
+svg {
+  pointer-events: none;
+}
+
+/* ===== TYPOGRAPHY ===== */
+.title {
+  font-size: 3rem;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+/* ===== LAYOUT ===== */
+.sequencer {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.hihat-track,
+.snare-track,
+.kick-track {
+  display: flex;
+  align-items: center;
+  width: 80%;
+  max-width: 900px;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+.kick,
+.snare,
+.hihat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ===== CONTROLS ===== */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+  margin: 0rem 1rem;
+  gap: 0.5rem;
+}
+
+.controls h2 {
+  color: var(--white);
+  font-size: 1.2rem;
+  min-width: 60px;
+}
+
+.controls button {
+  padding: 0.75rem 1rem;
+  border: none;
+  background: var(--button-bg);
+  color: var(--white);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 0.5rem;
+}
+
+.controls button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== PADS ===== */
+.pad {
+  transition: all 0.2s ease;
+  border-radius: 0.5rem;
+}
+
+.kick-pad,
+.snare-pad,
+.hihat-pad {
+  width: 4rem;
+  height: 4rem;
+  margin: 0.5rem 0.3rem;
+  cursor: pointer;
+}
+
+.kick-pad {
+  background: var(--kick-light);
+}
+
+.snare-pad {
+  background: var(--snare-light);
+}
+
+.hihat-pad {
+  background: var(--hihat-light);
+}
+
+.kick-pad.active {
+  background: var(--kick-active);
+  box-shadow: 0 0 20px var(--kick-active);
+}
+
+.snare-pad.active {
+  background: var(--snare-active);
+  box-shadow: 0 0 20px var(--snare-active);
+}
+
+.hihat-pad.active {
+  background: var(--hihat-active);
+  box-shadow: 0 0 20px var(--hihat-active);
+}
+
+/* ===== SELECT DROPDOWN ===== */
+select {
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  border-radius: 0.5rem;
+  border: none;
+  background: var(--white);
+  cursor: pointer;
+}
+
+/* ===== PLAY BUTTON ===== */
+.play {
+  padding: 1rem 3rem;
+  font-size: 1.5rem;
+  background: var(--kick-active);
+  color: var(--white);
+  border: none;
+  cursor: pointer;
+  margin-top: 2rem;
+  border-radius: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  transition: all 0.3s ease;
+}
+
+.play:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px var(--kick-active);
+}
+
+.play.active {
+  background: var(--snare-active);
+}
+
+.play.active:hover {
+  box-shadow: 0 0 30px var(--snare-active);
+}
+
+/* ===== MUTE BUTTON ===== */
+.mute.active {
+  background: var(--button-muted);
+}
+
+/* ===== TEMPO CONTROL ===== */
+.tempo {
+  margin: 2rem;
+  width: 30%;
+  max-width: 300px;
+}
+
+.tempo-slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  background: var(--button-bg);
+  cursor: pointer;
+  border-radius: 1rem;
+  outline: none;
+}
+
+.tempo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: var(--kick-active);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.tempo-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: var(--kick-active);
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.tempo p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  text-align: center;
+  color: var(--white);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media screen and (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+    letter-spacing: 0.3rem;
+  }
+  
+  .subtitle {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  
+  .hihat-track,
+  .snare-track,
+  .kick-track {
+    width: 95%;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .controls {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .kick-pad,
+  .snare-pad,
+  .hihat-pad {
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .tempo {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .title {
+    font-size: 1.5rem;
+    letter-spacing: 0.2rem;
+  }
+  
+  .controls h2 {
+    font-size: 1rem;
+  }
+  
+  .kick-pad,
+  .snare-pad,
+  .hihat-pad {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin: 0.3rem 0.2rem;
+  }
+  
+  .play {
+    padding: 0.75rem 2rem;
+    font-size: 1.2rem;
+  }
+  
+  select {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes playTrack {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.2);
+  }
+}

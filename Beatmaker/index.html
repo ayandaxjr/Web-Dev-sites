@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥁</text></svg>">
+    <link rel="stylesheet" href="./style.css" />
+    <title>Beatmaker | Drum Sequencer</title>
+  </head>
+  <body>
+    <!-- Instructions Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+      <div class="modal">
+        <h2>How to Play</h2>
+        <div class="instructions-list">
+          <div class="instruction-step">
+            <span class="step-number">1</span>
+            <div class="step-content">
+              <h3>Activate Pads</h3>
+              <p>Click on any colored pad to activate it. Active pads will glow brighter.</p>
+            </div>
+          </div>
+          <div class="instruction-step">
+            <span class="step-number">2</span>
+            <div class="step-content">
+              <h3>Create a Pattern</h3>
+              <p>Each row is a different instrument: Kick (top), Snare (middle), Hi-Hat (bottom). Each column represents a beat in the sequence.</p>
+            </div>
+          </div>
+          <div class="instruction-step">
+            <span class="step-number">3</span>
+            <div class="step-content">
+              <h3>Press Play</h3>
+              <p>Click the Play button to hear your beat loop. Click again to Stop.</p>
+            </div>
+          </div>
+          <div class="instruction-step">
+            <span class="step-number">4</span>
+            <div class="step-content">
+              <h3>Adjust Tempo</h3>
+              <p>Use the slider to speed up or slow down your beat (20-300 BPM).</p>
+            </div>
+          </div>
+          <div class="instruction-step">
+            <span class="step-number">5</span>
+            <div class="step-content">
+              <h3>Change Sounds</h3>
+              <p>Use the dropdown menus to select different drum samples for each instrument.</p>
+            </div>
+          </div>
+          <div class="instruction-step">
+            <span class="step-number">6</span>
+            <div class="step-content">
+              <h3>Mute Tracks</h3>
+              <p>Click the mute button next to each instrument to silence it.</p>
+            </div>
+          </div>
+        </div>
+        <button class="close-modal" id="close-modal">Got it!</button>
+      </div>
+    </div>
+
+    <div class="sequencer">
+      <div class="header-row">
+        <h1 class="title">Beatmaker</h1>
+        <!-- <button class="instructions-btn" id="instructions-btn"> -->
+          <!-- <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+            <path d="M12 17h.01"></path>
+          </svg>
+          Instructions
+        </button> -->
+      </div>
+      <button class="instructions-btn" id="instructions-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+            <path d="M12 17h.01"></path>
+          </svg>
+          Instructions
+        </button>
+      <p class="subtitle">Create your own beats with this interactive drum sequencer</p>
+      
+      <div class="kick-track">
+        <div class="controls">
+          <h2>Kick</h2>
+          <button data-track="0" class="mute kick-volume">
+            <i class="fas fa-volume-mute"></i>
+          </button>
+          <select name="kick-select" id="kick-select">
+            <option value="./sounds/kick-classic.wav">Classic Kick</option>
+            <option value="./sounds/kick-808.wav">808 Kick</option>
+            <option value="./sounds/kick-heavy.wav">Kick Heavy</option>
+            <option value="./sounds/kick-softy.wav">Kick Softy</option>
+          </select>
+        </div>
+        <div class="kick">
+          <div class="pad kick-pad b0"></div>
+          <div class="pad kick-pad b1"></div>
+          <div class="pad kick-pad b2"></div>
+          <div class="pad kick-pad b3"></div>
+          <div class="pad kick-pad b4"></div>
+          <div class="pad kick-pad b5"></div>
+          <div class="pad kick-pad b6"></div>
+          <div class="pad kick-pad b7"></div>
+        </div>
+      </div>
+      
+      <div class="snare-track">
+        <div class="controls">
+          <h2>Snare</h2>
+          <button data-track="1" class="mute snare-volume">
+            <i class="fas fa-volume-mute"></i>
+          </button>
+          <select name="snare-select" id="snare-select">
+            <option value="./sounds/snare-acoustic01.wav">Classic Snare</option>
+            <option value="./sounds/snare-808.wav">808 Snare</option>
+            <option value="./sounds/snare-vinyl02.wav">Snare Vinyl</option>
+          </select>
+        </div>
+        <div class="snare">
+          <div class="pad snare-pad b0"></div>
+          <div class="pad snare-pad b1"></div>
+          <div class="pad snare-pad b2"></div>
+          <div class="pad snare-pad b3"></div>
+          <div class="pad snare-pad b4"></div>
+          <div class="pad snare-pad b5"></div>
+          <div class="pad snare-pad b6"></div>
+          <div class="pad snare-pad b7"></div>
+        </div>
+      </div>
+      
+      <div class="hihat-track">
+        <div class="controls">
+          <h2>Hi-Hat</h2>
+          <button data-track="2" class="mute hihat-volume">
+            <i class="fas fa-volume-mute"></i>
+          </button>
+          <select name="hihat-select" id="hihat-select">
+            <option value="./sounds/hihat-acoustic01.wav">Hihat Acoustic</option>
+            <option value="./sounds/hihat-808.wav">808 Hihat</option>
+          </select>
+        </div>
+        <div class="hihat">
+          <div class="pad hihat-pad b0"></div>
+          <div class="pad hihat-pad b1"></div>
+          <div class="pad hihat-pad b2"></div>
+          <div class="pad hihat-pad b3"></div>
+          <div class="pad hihat-pad b4"></div>
+          <div class="pad hihat-pad b5"></div>
+          <div class="pad hihat-pad b6"></div>
+          <div class="pad hihat-pad b7"></div>
+        </div>
+      </div>
+      
+      <button class="play">Play</button>
+      
+      <div class="tempo">
+        <input
+          type="range"
+          class="tempo-slider"
+          max="300"
+          min="20"
+          value="150"
+        />
+        <p>Tempo: <span class="tempo-nr">150</span> BPM</p>
+      </div>
+    </div>
+
+    <audio class="kick-sound" src="./sounds/kick-classic.wav" preload="auto"></audio>
+    <audio class="snare-sound" src="./sounds/snare-acoustic01.wav" preload="auto"></audio>
+    <audio class="hihat-sound" src="./sounds/hihat-acoustic01.wav" preload="auto"></audio>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/js/all.min.js"
+      integrity="sha256-MAgcygDRahs+F/Nk5Vz387whB4kSK9NXlDN3w58LLq0="
+      crossorigin="anonymous"
+    ></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

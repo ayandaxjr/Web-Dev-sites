@@ -4,7 +4,7 @@ class DrumKit {
     this.playBtn = document.querySelector(".play");
     this.currentKick = "./sounds/kick-classic.wav";
     this.currentSnare = "./sounds/snare-acoustic01.wav";
-    this.currentHihat = "./sounds/hihat.acoustic01.wav";
+    this.currentHihat = "./sounds/hihat-acoustic01.wav";
     this.kickAudio = document.querySelector(".kick-sound");
     this.snareAudio = document.querySelector(".snare-sound");
     this.hihatAudio = document.querySelector(".hihat-sound");
@@ -15,40 +15,42 @@ class DrumKit {
     this.muteBtns = document.querySelectorAll(".mute");
     this.tempoSlider = document.querySelector(".tempo-slider");
   }
+
   activePad() {
     this.classList.toggle("active");
   }
+
   repeat() {
     let step = this.index % 8;
     const activeBars = document.querySelectorAll(`.b${step}`);
-    //Loop over the pads
-    activeBars.forEach(bar => {
+    
+    // Loop over the pads
+    activeBars.forEach((bar) => {
       bar.style.animation = `playTrack 0.3s alternate ease-in-out 2`;
+      
       if (bar.classList.contains("active")) {
         if (bar.classList.contains("kick-pad")) {
           this.kickAudio.currentTime = 0;
-          this.kickAudio.play();
+          this.kickAudio.play().catch(e => console.log("Kick audio error:", e));
         }
         if (bar.classList.contains("snare-pad")) {
           this.snareAudio.currentTime = 0;
-          this.snareAudio.play();
+          this.snareAudio.play().catch(e => console.log("Snare audio error:", e));
         }
         if (bar.classList.contains("hihat-pad")) {
           this.hihatAudio.currentTime = 0;
-          this.hihatAudio.play();
+          this.hihatAudio.play().catch(e => console.log("Hihat audio error:", e));
         }
       }
     });
     this.index++;
   }
+
   start() {
     const interval = (60 / this.bpm) * 1000;
-    //Check if it's playing
 
     if (this.isPlaying) {
-      //Clear the interval
       clearInterval(this.isPlaying);
-      console.log(this.isPlaying);
       this.isPlaying = null;
     } else {
       this.isPlaying = setInterval(() => {
@@ -56,9 +58,8 @@ class DrumKit {
       }, interval);
     }
   }
-  updateBtn() {
-    //NULL
 
+  updateBtn() {
     if (!this.isPlaying) {
       this.playBtn.innerText = "Stop";
       this.playBtn.classList.add("active");
@@ -67,9 +68,11 @@ class DrumKit {
       this.playBtn.classList.remove("active");
     }
   }
+
   changeSound(e) {
     const selectionName = e.target.name;
     const selectionValue = e.target.value;
+    
     switch (selectionName) {
       case "kick-select":
         this.kickAudio.src = selectionValue;
@@ -82,9 +85,11 @@ class DrumKit {
         break;
     }
   }
+
   mute(e) {
     const muteIndex = e.target.getAttribute("data-track");
     e.target.classList.toggle("active");
+    
     if (e.target.classList.contains("active")) {
       switch (muteIndex) {
         case "0":
@@ -111,52 +116,82 @@ class DrumKit {
       }
     }
   }
+
   changeTempo(e) {
     const tempoText = document.querySelector(".tempo-nr");
-
     tempoText.innerText = e.target.value;
   }
+
   updateTempo(e) {
     this.bpm = e.target.value;
     clearInterval(this.isPlaying);
     this.isPlaying = null;
     const playBtn = document.querySelector(".play");
+    
     if (playBtn.classList.contains("active")) {
       this.start();
     }
   }
 }
 
+// Initialize DrumKit
 const drumKit = new DrumKit();
 
-//Event Listeners
+// Instructions Modal
+const modalOverlay = document.getElementById("modal-overlay");
+const instructionsBtn = document.getElementById("instructions-btn");
+const closeModalBtn = document.getElementById("close-modal");
 
-drumKit.pads.forEach(pad => {
+// Show modal on page load
+window.addEventListener("load", () => {
+  modalOverlay.classList.add("active");
+});
+
+// Toggle modal
+instructionsBtn.addEventListener("click", () => {
+  modalOverlay.classList.add("active");
+});
+
+closeModalBtn.addEventListener("click", () => {
+  modalOverlay.classList.remove("active");
+});
+
+// Close modal when clicking outside
+modalOverlay.addEventListener("click", (e) => {
+  if (e.target === modalOverlay) {
+    modalOverlay.classList.remove("active");
+  }
+});
+
+// Event Listeners
+drumKit.pads.forEach((pad) => {
   pad.addEventListener("click", drumKit.activePad);
-  pad.addEventListener("animationend", function() {
+  pad.addEventListener("animationend", function () {
     this.style.animation = "";
   });
 });
 
-drumKit.playBtn.addEventListener("click", function() {
+drumKit.playBtn.addEventListener("click", function () {
   drumKit.updateBtn();
   drumKit.start();
 });
 
-drumKit.selects.forEach(select => {
-  select.addEventListener("change", function(e) {
+drumKit.selects.forEach((select) => {
+  select.addEventListener("change", function (e) {
     drumKit.changeSound(e);
   });
 });
-drumKit.muteBtns.forEach(btn => {
-  btn.addEventListener("click", function(e) {
+
+drumKit.muteBtns.forEach((btn) => {
+  btn.addEventListener("click", function (e) {
     drumKit.mute(e);
   });
 });
 
-drumKit.tempoSlider.addEventListener("input", function(e) {
+drumKit.tempoSlider.addEventListener("input", function (e) {
   drumKit.changeTempo(e);
 });
-drumKit.tempoSlider.addEventListener("change", function(e) {
+
+drumKit.tempoSlider.addEventListener("change", function (e) {
   drumKit.updateTempo(e);
 });

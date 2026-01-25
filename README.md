@@ -1,91 +1,162 @@
-# 🚀 Web Development Training Projects
+# Web Development Projects Portfolio
 
-## 📖 About This Repository
+## About This Repository
 
-This repository contains a comprehensive collection of web development projects that I completed during my learning journey. These projects were originally pushed to an older GitHub account that I no longer have access to. I am now re-uploading them to my current GitHub as a portfolio of my skills and expertise in web development.
-
----
-
-## 🎯 Purpose
-
-These projects serve as proof of my coding abilities and demonstrate my proficiency across various web development technologies and concepts. Each project represents a milestone in my development journey, showcasing progressive learning from fundamentals to more advanced implementations.
+A collection of web development projects built during the 2023 Web Development Bootcamp by Dr. Angela Yu. These projects have been enhanced with additional features, improved code structure, and professional documentation for portfolio presentation.
 
 ---
 
-## 🛠️ Technologies & Concepts Covered
+## Featured Projects
 
-### Frontend
-- **HTML5** - Semantic markup and structure
-- **CSS3** - Styling, Flexbox, Grid, Animations
-- **JavaScript** - ES6+, DOM Manipulation, Event Handling
-- **React.js** - Components, State Management, Hooks
-- **Bootstrap** - Responsive design framework
-- **Tailwind CSS** - Utility-first CSS framework
-
-### Backend
-- **Node.js** - Server-side JavaScript runtime
-- **Express.js** - Web application framework
-- **EJS** - Templating engine
-- **RESTful APIs** - API design and consumption
-
-### Tools & Concepts
-- **NPM** - Package management
-- **Git** - Version control
-- **Postman** - API testing
-- **Firebase** - Backend as a Service
-- **Middleware** - Request/Response handling
+These six projects demonstrate proficiency in frontend development, API integration, interactive applications, and modern web design.
 
 ---
 
-## 📁 Project Highlights
+### 1. QR Code Generator
 
-| Project | Description | Technologies |
-|---------|-------------|--------------|
-| **QR Code Generator** | Generates QR codes from user input | Node.js, NPM |
-| **Simon Game** | Classic memory game implementation | JavaScript, jQuery |
-| **Drum Kit** | Interactive drum machine | JavaScript, DOM |
-| **Weather App** | Real-time weather information | APIs, JavaScript |
-| **Keeper App (React)** | Note-taking application | React.js |
-| **To-Do List** | Task management application | Node.js, EJS |
-| **Various Landing Pages** | Responsive website designs | HTML, CSS, Bootstrap |
-| **Newsletter Signup** | Email subscription system | Node.js, Express |
-| **Event Booking App** | Event management system | JavaScript, Firebase |
+**Technologies:** HTML5, CSS3, JavaScript (ES6+), QRCode.js
 
----
+A modern QR code generator with a polished UI. Users can input any text or URL and instantly generate downloadable QR codes.
 
-## 🌟 Skills Demonstrated
+**Key Features:**
+- Real-time QR code generation
+- Download as PNG (high resolution)
+- Copy to clipboard functionality
+- Responsive design with smooth animations
 
-- ✅ Responsive Web Design
-- ✅ JavaScript Programming
-- ✅ React Component Architecture
-- ✅ Backend Development with Node.js
-- ✅ API Integration & Development
-- ✅ Database Operations
-- ✅ Version Control with Git
-- ✅ Problem Solving & Debugging
+[View Project](./QR-Code-Generator/)
 
 ---
 
-## 👨‍💻 Author
+### 2. Beatmaker - Drum Sequencer
 
-**Ayanda Jr**
+**Technologies:** HTML5, CSS3, JavaScript (ES6 Classes), Web Audio API
 
-This repository represents my dedication to continuous learning and improvement in web development. Each project, regardless of its complexity, has contributed to building my expertise as a developer.
+An interactive 8-step drum machine with multiple instrument tracks. Create custom beats with real-time playback and tempo control.
+
+**Key Features:**
+- 8-step sequencer grid with Kick, Snare, and Hi-Hat tracks
+- Multiple sound samples per instrument
+- Adjustable tempo (20-300 BPM)
+- Track muting and sound selection
+- Built-in instructions modal
+
+[View Project](./Beatmaker/)
+
+---
+
+### 3. Photon - Image Gallery
+
+**Technologies:** HTML5, CSS3, JavaScript (ES6+), Pexels API, Fetch API
+
+A sleek image gallery powered by the Pexels API. Browse curated photos, search by keyword, and download high-resolution images.
+
+**Key Features:**
+- RESTful API integration with authentication headers
+- Search functionality with pagination
+- Responsive CSS Grid layout
+- Lazy loading for performance
+
+[View Project](./Photon/)
 
 ---
 
-## 📝 Note
+### 4. Simon Game
 
-These projects span different periods of my learning journey. Some may use older patterns or approaches that I've since improved upon. They are preserved here in their original form to showcase my growth and the breadth of concepts I've explored.
+**Technologies:** HTML5, CSS3, JavaScript, jQuery
+
+The classic memory game with a retro arcade aesthetic. Test your memory by repeating increasingly complex color sequences.
+
+**Key Features:**
+- Progressive difficulty with growing sequences
+- Audio-visual feedback for each color
+- Game state management
+- Built-in instructions modal
+
+[View Project](./Simon-Game/)
 
 ---
 
-## 📫 Connect With Me
+### 5. GSAP Animation Website
 
-Feel free to explore these projects and reach out if you have any questions or opportunities!
+**Technologies:** HTML5, CSS3, GSAP 3, ScrollMagic, Barba.js
 
-[![GitHub](https://img.shields.io/badge/GitHub-ayandaxjr-181717?style=for-the-badge&logo=github)](https://github.com/ayandaxjr)
+A visually stunning multi-page website showcasing advanced CSS and JavaScript animations with smooth page transitions.
+
+**Key Features:**
+- GSAP timeline animations
+- Scroll-triggered effects
+- Custom cursor interactions
+- Barba.js page transitions
+
+[View Project](./GSAP-Animation-Website/)
 
 ---
+
+### 6. PayPal Clone
+
+**Technologies:** HTML5, CSS3, JavaScript
+
+A pixel-perfect recreation of PayPal's landing page UI, demonstrating attention to detail and modern CSS techniques.
+
+**Key Features:**
+- Multi-page navigation
+- Responsive layout
+- Professional UI/UX design
+- Clean, semantic HTML
+
+[View Project](./PayPal-Clone/)
+
+---
+
+## Technical Skills Demonstrated
+
+| Category | Technologies |
+|----------|-------------|
+| Frontend | HTML5, CSS3, JavaScript (ES6+) |
+| Styling | Flexbox, CSS Grid, CSS Animations, CSS Variables |
+| JavaScript | DOM Manipulation, Event Handling, Async/Await, Classes |
+| APIs | REST API Integration, Fetch API, Authentication Headers |
+| Libraries | jQuery, GSAP, ScrollMagic, Barba.js, QRCode.js |
+| Audio | Web Audio API, HTML5 Audio Elements |
+| Design | Responsive Design, Mobile-First, UI/UX Principles |
+
+---
+
+## Additional Projects
+
+This repository also contains various other web development exercises from the bootcamp curriculum, including landing pages, Bootstrap projects, and JavaScript fundamentals.
+
+---
+
+## Setup Instructions
+
+Each project can be run by opening the `index.html` file in a modern web browser. 
+
+For projects with audio (Beatmaker, Simon Game), run a local server for best results:
+
+```bash
+python -m http.server 8080 --directory ./ProjectName
+```
+
+---
+
+## Author
+
+**Ayanda Jr Vilakazi**
+
+These projects represent my dedication to continuous learning and improvement in web development. Each project has contributed to building my expertise as a frontend developer.
+
+---
+
+## Connect
+
+Feel free to explore these projects and reach out for questions or opportunities.
+
+GitHub: [github.com/ayandaxjr](https://github.com/ayandaxjr)
+
+---
+
+VILATECH by Ayanda Jr Vilakazi
 
 *Last Updated: January 2026*
